@@ -1,0 +1,23 @@
+{
+  "biggest blob, no cleaning": {
+    "mean_error_px": 9.83,
+    "max_error_px": 268.3,
+    "no_position": "9/400",
+    "within_object_radius": "94.5%",
+    "frames_per_second": 128
+  },
+  "biggest blob": {
+    "mean_error_px": 10.38,
+    "max_error_px": 268.6,
+    "no_position": "8/400",
+    "within_object_radius": "94.2%",
+    "frames_per_second": 133
+  },
+  "tracker": {
+    "mean_error_px": 2.4,
+    "max_error_px": 27.8,
+    "no_position": "0/400",
+    "within_object_radius": "97.5%",
+    "frames_per_second": 135
+  }
+}
