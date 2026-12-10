@@ -1,0 +1,9 @@
+{
+  "source": "D:\\INternship\\AI-ML-INTERNSHIP\\completed weeks\\Week 07\\Pill_Detector\\outputs\\demo_input.mp4",
+  "source_fps": 15,
+  "frames": 240,
+  "ms_per_frame": 52.4,
+  "fps": 19.1,
+  "avg_pills": 18.5,
+  "max_pills": 22
+}

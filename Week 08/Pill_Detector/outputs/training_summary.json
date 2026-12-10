@@ -1,0 +1,7 @@
+{
+  "epochs": 30,
+  "image_size": 416,
+  "best_epoch": 30,
+  "minutes": 14.2,
+  "first_epoch_mAP50": 0.909
+}
