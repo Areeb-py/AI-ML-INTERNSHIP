@@ -1,0 +1,11 @@
+Model: qwen3.5:2b (1.9 billion parameters, running on your CPU through Ollama)
+
+Answer: A large language model (LLM) is an artificial intelligence system trained on vast amounts of text data to understand, generate, and reason about human language. These models are designed to mimic human-like capabilities such as reading comprehension, writing, coding, and logical deduction by learning patterns from their training corpus.
+Stats:  {'seconds': 29.3, 'prompt_tokens': 24, 'answer_tokens': 61, 'tokens_per_second': 5.3} 
+
+With a system prompt: Overfitting occurs when a model memorizes training data instead of learning general patterns, leading to poor performance on unseen examples. 
+
+temperature 0.0: ['Neural Brews', 'Neural Brews', 'Neural Brews']
+temperature 1.2: ['Synapse Roasters', 'Neural Brew Station', 'Cogita Café']
+
+Memory comes from resending the history: Your name is Alex and you are learning machine learning.

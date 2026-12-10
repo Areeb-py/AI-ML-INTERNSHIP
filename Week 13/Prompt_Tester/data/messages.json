@@ -1,0 +1,18 @@
+[
+  {"text": "I was charged twice for my October subscription.", "label": "billing"},
+  {"text": "The app closes by itself whenever I open the camera.", "label": "technical"},
+  {"text": "My parcel was supposed to arrive on Monday and it is still not here.", "label": "shipping"},
+  {"text": "Do you have a shop in Lahore?", "label": "other"},
+  {"text": "Please send me an invoice with my company name on it.", "label": "billing"},
+  {"text": "I can't log in, it says my password is wrong but it isn't.", "label": "technical"},
+  {"text": "The tracking number you gave me does not exist.", "label": "shipping"},
+  {"text": "I just wanted to say your staff were really kind.", "label": "other"},
+  {"text": "Why did the price go up this month without warning?", "label": "billing"},
+  {"text": "The screen stays black after the latest update.", "label": "technical"},
+  {"text": "You delivered it to my old address, how do I get it?", "label": "shipping"},
+  {"text": "Are you hiring interns this summer?", "label": "other"},
+  {"text": "My card was declined but the money left my account.", "label": "billing"},
+  {"text": "The headphones will not pair with my phone.", "label": "technical"},
+  {"text": "The box arrived crushed and one item is missing.", "label": "shipping"},
+  {"text": "Can I write about your company for my university project?", "label": "other"}
+]

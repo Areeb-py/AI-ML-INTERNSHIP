@@ -1,0 +1,22 @@
+{
+  "1 vague": {
+    "accuracy": 0.0625,
+    "clean_format": 0.0,
+    "seconds_per_message": 7.2
+  },
+  "2 labels": {
+    "accuracy": 0.875,
+    "clean_format": 1.0,
+    "seconds_per_message": 4.4
+  },
+  "3 labels + rules": {
+    "accuracy": 0.8125,
+    "clean_format": 1.0,
+    "seconds_per_message": 5.9
+  },
+  "4 rules + examples": {
+    "accuracy": 0.9375,
+    "clean_format": 1.0,
+    "seconds_per_message": 6.4
+  }
+}

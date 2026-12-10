@@ -1,0 +1,9 @@
+Model: qwen3.5:2b   4 prompts x 16 messages
+
+1 vague              accuracy 6%   clean one-word reply 0%   7.7 s
+2 labels             accuracy 88%   clean one-word reply 100%   3.8 s
+3 labels + rules     accuracy 81%   clean one-word reply 100%   5.2 s
+4 rules + examples   accuracy 94%   clean one-word reply 100%   5.1 s
+
+Best prompt: 4 rules + examples
+  missed: The tracking number you gave me does not exist.  expected shipping, got 'technical'

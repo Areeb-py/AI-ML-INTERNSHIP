@@ -1,0 +1,6 @@
+{
+  "1 vague": "What is this message about?\n\n{text}",
+  "2 labels": "Classify the message as billing, technical, shipping or other. Reply with one word.\n\nMessage: {text}",
+  "3 labels + rules": "Classify a customer message. Reply with exactly one word from this list: billing, technical, shipping, other.\n- billing: payments, prices, invoices, refunds\n- technical: something does not work, login problems\n- shipping: delivery, parcels, tracking, damaged parcels\n- other: everything else, including praise and general questions\n\nMessage: {text}",
+  "4 rules + examples": "Classify a customer message. Reply with exactly one word from this list: billing, technical, shipping, other.\n\nMessage: I want my money back for the cancelled order.\nAnswer: billing\nMessage: The website shows error 500.\nAnswer: technical\nMessage: When will my order come?\nAnswer: shipping\nMessage: What are your opening hours?\nAnswer: other\n\nMessage: {text}\nAnswer:"
+}

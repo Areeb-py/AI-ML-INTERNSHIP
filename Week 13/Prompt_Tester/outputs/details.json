@@ -1,0 +1,450 @@
+[
+ {
+  "prompt": "1 vague",
+  "text": "I was charged twice for my October subscription.",
+  "expected": "billing",
+  "reply": "This message indicates that the sender has been **charged two separate times** for a single service: their",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "The app closes by itself whenever I open the camera.",
+  "expected": "technical",
+  "reply": "This message indicates a **bug or instability in your camera application**, specifically related to how it handles the",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "My parcel was supposed to arrive on Monday and it is still not here.",
+  "expected": "shipping",
+  "reply": "This message is a **customer complaint** regarding a failed delivery.\n\nSpecifically, the sender (",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "Do you have a shop in Lahore?",
+  "expected": "other",
+  "reply": "This message is asking **if the recipient has a physical retail store located in Lahore, Pakistan**.",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "Please send me an invoice with my company name on it.",
+  "expected": "billing",
+  "reply": "This message is a **request for an invoice**.\n\nThe sender is asking the recipient to generate and",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "I can't log in, it says my password is wrong but it isn't.",
+  "expected": "technical",
+  "reply": "This message indicates a **conflict between the system's authentication logic and your actual credentials**. Specifically,",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "The tracking number you gave me does not exist.",
+  "expected": "shipping",
+  "reply": "This message indicates that **the tracking number you provided is invalid or has been entered incorrectly**.\n\nHere",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "I just wanted to say your staff were really kind.",
+  "expected": "other",
+  "reply": "This message is a **positive feedback comment** directed at the service provided by someone's staff.",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "Why did the price go up this month without warning?",
+  "expected": "billing",
+  "reply": "This message appears to be a **customer complaint or inquiry** regarding a recent financial transaction.\n\nHere",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "The screen stays black after the latest update.",
+  "expected": "technical",
+  "reply": "This message indicates a **system error or bug** related to your device's software, specifically concerning the",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "You delivered it to my old address, how do I get it?",
+  "expected": "shipping",
+  "reply": "This message indicates that **a package was sent to an incorrect or outdated address**.\n\nHere's a",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "Are you hiring interns this summer?",
+  "expected": "other",
+  "reply": "This message is a **job inquiry** or an **advertisement for an internship opportunity**.\n\nIt is",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "My card was declined but the money left my account.",
+  "expected": "billing",
+  "reply": "This message indicates a **transaction dispute** where your bank or credit card company has detected that funds were",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "The headphones will not pair with my phone.",
+  "expected": "technical",
+  "reply": "This message indicates a **connection failure** between your audio device (headphones) and your smartphone.",
+  "read_as": null
+ },
+ {
+  "prompt": "1 vague",
+  "text": "The box arrived crushed and one item is missing.",
+  "expected": "shipping",
+  "reply": "This message indicates a **shipping or delivery issue** where the sender (likely you) has received a",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "1 vague",
+  "text": "Can I write about your company for my university project?",
+  "expected": "other",
+  "reply": "This message is a **request for permission or guidance** from a student to an individual (likely a",
+  "read_as": null
+ },
+ {
+  "prompt": "2 labels",
+  "text": "I was charged twice for my October subscription.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "The app closes by itself whenever I open the camera.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "My parcel was supposed to arrive on Monday and it is still not here.",
+  "expected": "shipping",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "Do you have a shop in Lahore?",
+  "expected": "other",
+  "reply": "Other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "Please send me an invoice with my company name on it.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "I can't log in, it says my password is wrong but it isn't.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "The tracking number you gave me does not exist.",
+  "expected": "shipping",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "I just wanted to say your staff were really kind.",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "Why did the price go up this month without warning?",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "The screen stays black after the latest update.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "You delivered it to my old address, how do I get it?",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "Are you hiring interns this summer?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "My card was declined but the money left my account.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "The headphones will not pair with my phone.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "The box arrived crushed and one item is missing.",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "2 labels",
+  "text": "Can I write about your company for my university project?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "I was charged twice for my October subscription.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "The app closes by itself whenever I open the camera.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "My parcel was supposed to arrive on Monday and it is still not here.",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "Do you have a shop in Lahore?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "Please send me an invoice with my company name on it.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "I can't log in, it says my password is wrong but it isn't.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "The tracking number you gave me does not exist.",
+  "expected": "shipping",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "I just wanted to say your staff were really kind.",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "Why did the price go up this month without warning?",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "The screen stays black after the latest update.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "You delivered it to my old address, how do I get it?",
+  "expected": "shipping",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "Are you hiring interns this summer?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "My card was declined but the money left my account.",
+  "expected": "billing",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "The headphones will not pair with my phone.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "The box arrived crushed and one item is missing.",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "3 labels + rules",
+  "text": "Can I write about your company for my university project?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "I was charged twice for my October subscription.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "The app closes by itself whenever I open the camera.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "My parcel was supposed to arrive on Monday and it is still not here.",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "Do you have a shop in Lahore?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "Please send me an invoice with my company name on it.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "I can't log in, it says my password is wrong but it isn't.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "The tracking number you gave me does not exist.",
+  "expected": "shipping",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "I just wanted to say your staff were really kind.",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "Why did the price go up this month without warning?",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "The screen stays black after the latest update.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "You delivered it to my old address, how do I get it?",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "Are you hiring interns this summer?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "My card was declined but the money left my account.",
+  "expected": "billing",
+  "reply": "billing",
+  "read_as": "billing"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "The headphones will not pair with my phone.",
+  "expected": "technical",
+  "reply": "technical",
+  "read_as": "technical"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "The box arrived crushed and one item is missing.",
+  "expected": "shipping",
+  "reply": "shipping",
+  "read_as": "shipping"
+ },
+ {
+  "prompt": "4 rules + examples",
+  "text": "Can I write about your company for my university project?",
+  "expected": "other",
+  "reply": "other",
+  "read_as": "other"
+ }
+]
