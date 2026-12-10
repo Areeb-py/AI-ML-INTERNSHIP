@@ -1,0 +1,12 @@
+{
+  "answerable_questions": 15,
+  "retrieval_hit_at_k": 0.9333333333333333,
+  "rag_answer_correct": 0.7333333333333333,
+  "closed_book_answer_correct": 0.2,
+  "citation_rate": 1.0,
+  "unanswerable_questions": 3,
+  "abstention_rate": 1.0,
+  "average_seconds_per_rag_answer": 27.933333333333334,
+  "top_k": 4,
+  "llm": "qwen3.5:2b"
+}
