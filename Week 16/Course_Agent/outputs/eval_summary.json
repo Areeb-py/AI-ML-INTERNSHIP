@@ -1,0 +1,44 @@
+{
+  "new-A": {
+    "answerable_correct": "6/10",
+    "wrongly_refused": 3,
+    "wrong_answers_given": 1,
+    "unanswerable_refused": "2/2",
+    "seconds_per_question": 38.8
+  },
+  "new-B": {
+    "answerable_correct": "8/10",
+    "wrongly_refused": 1,
+    "wrong_answers_given": 1,
+    "unanswerable_refused": "2/2",
+    "seconds_per_question": 22.8
+  },
+  "new-C": {
+    "answerable_correct": "6/10",
+    "wrongly_refused": 3,
+    "wrong_answers_given": 1,
+    "unanswerable_refused": "2/2",
+    "seconds_per_question": 27.2
+  },
+  "old-A": {
+    "answerable_correct": "11/15",
+    "wrongly_refused": 3,
+    "wrong_answers_given": 1,
+    "unanswerable_refused": "3/3",
+    "seconds_per_question": 27.9
+  },
+  "old-B": {
+    "answerable_correct": "12/15",
+    "wrongly_refused": 2,
+    "wrong_answers_given": 1,
+    "unanswerable_refused": "3/3",
+    "seconds_per_question": 43.2
+  },
+  "old-C": {
+    "answerable_correct": "11/15",
+    "wrongly_refused": 2,
+    "wrong_answers_given": 2,
+    "unanswerable_refused": "3/3",
+    "seconds_per_question": 40.6
+  }
+}

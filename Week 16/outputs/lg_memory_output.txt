@@ -1,0 +1,10 @@
+[conversation-1] My name is Alex. Reply with OK.
+      -> OK
+[conversation-1] What is my name? One word.
+      -> Alex
+[conversation-2] Have I told you the name of me, the user? Answer yes or no.
+      -> No
+
+Saved messages in conversation-1: 4
+Saved checkpoints in conversation-1: 6
+InMemorySaver forgets when the program ends; SQLite or Postgres savers keep the data.

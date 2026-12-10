@@ -1,0 +1,28 @@
+Result: {'text': 'HELLO GRAPH WORLD', 'words': 3, 'log': ['cleaned', 'counted', 'shouted']}
+
+Step by step (what each node changed):
+   {'clean': {'text': 'a b', 'log': ['cleaned']}}
+   {'count': {'words': 2, 'log': ['counted']}}
+   {'shout': {'text': 'A B', 'log': ['shouted']}}
+
+The graph as a Mermaid diagram:
+---
+config:
+  flowchart:
+    curve: linear
+---
+graph TD;
+	__start__([<p>__start__</p>]):::first
+	clean(clean)
+	count(count)
+	shout(shout)
+	__end__([<p>__end__</p>]):::last
+	__start__ --> clean;
+	clean --> count;
+	clean --> shout;
+	count --> __end__;
+	shout --> __end__;
+	classDef default fill:#f2f0ff,line-height:1.2
+	classDef first fill-opacity:0
+	classDef last fill:#bfb6fc
+

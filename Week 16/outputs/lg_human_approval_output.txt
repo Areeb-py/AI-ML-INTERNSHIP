@@ -1,0 +1,8 @@
+Paused with: {'question': 'Send this message?', 'message': 'Dear Sara, your report is ready.'}
+Waiting before node: ('approve',)
+Person answered 'yes' -> status: sent (simulated)
+
+Paused with: {'question': 'Send this message?', 'message': 'Dear Sara, your report is ready.'}
+Waiting before node: ('approve',)
+Person answered 'no' -> status: rejected
+

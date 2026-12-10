@@ -1,0 +1,62 @@
+[
+ {
+  "question": "What is the weekly deliverable for Week 8?",
+  "answer": "The context does not contain information about the weekly deliverable for Week 8. It only lists topics for Weeks 9, 10, and 11 [3]. I don't know based on the documents.",
+  "seconds": 53.5
+ },
+ {
+  "question": "Which week of the plan covers CNNs, and which visual explanation method does it list?",
+  "answer": "The plan covers CNNs in Week 6 [1]. The visual explanation method listed is Grad-CAM [2][4].",
+  "seconds": 50.1
+ },
+ {
+  "question": "What is the Week 2 deliverable?",
+  "answer": "I don't know based on the documents.",
+  "seconds": 0.4
+ },
+ {
+  "question": "Which activities belong to Capstone Sprint 2?",
+  "answer": "Capstone Sprint 2 involved core model development and iteration, including error analysis, ablation experiments, and documenting experiments [1][2]. It also focused on working with the data pipeline and establishing baseline results [2].",
+  "seconds": 56.5
+ },
+ {
+  "question": "Which three models are compared in the Week 03 bank churn project?",
+  "answer": "The three models compared in the Week 03 bank churn project are Random Forest, XGBoost, and LightGBM [1][2].",
+  "seconds": 54.0
+ },
+ {
+  "question": "Under what file name is the trained bank churn pipeline saved?",
+  "answer": "The trained bank churn pipeline is saved using `model_pipeline.pkl` [1].",
+  "seconds": 46.0
+ },
+ {
+  "question": "Which values of k does the credit card project test for K-Means?",
+  "answer": "The project tests K-Means with k values from 2 to 8 [4].",
+  "seconds": 48.6
+ },
+ {
+  "question": "Which optimizer does the NumPy network in the telecom churn project use?",
+  "answer": "The NumPy network uses Adam as its optimizer [2].",
+  "seconds": 38.6
+ },
+ {
+  "question": "What test accuracy did the fine-tuned ResNet-18 reach on CIFAR-10?",
+  "answer": "The fine-tuned ResNet-18 reached an accuracy of 84.1% on the 10,000 CIFAR-10 test images [3].",
+  "seconds": 40.3
+ },
+ {
+  "question": "Which CIFAR-10 class had the lowest accuracy for the from-scratch CNN trained on all images?",
+  "answer": "The document does not specify which individual CIFAR-10 class had the lowest accuracy for the from-scratch CNN trained on all images. It only provides aggregate test accuracy metrics [4]. I don't know based on the documents.",
+  "seconds": 42.5
+ },
+ {
+  "question": "What is the phone number of the internship supervisor?",
+  "answer": "I don't know based on the documents.",
+  "seconds": 0.4
+ },
+ {
+  "question": "What is the office address of Axiom Intelligent Solutions?",
+  "answer": "I don't know based on the documents. The provided context lists internship schedules and project details but does not contain any information about the company's physical office address [1][2][3][4].",
+  "seconds": 34.9
+ }
+]

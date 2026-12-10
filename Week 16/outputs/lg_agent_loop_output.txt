@@ -1,0 +1,21 @@
+Hand-built agent:
+  human: What is the population of Lahore plus the population of Karachi, in millions?
+  model calls city_population({'city': 'Lahore'})
+  model calls city_population({'city': 'Karachi'})
+  tool: 13.0
+  tool: 20.4
+  model calls calculator({'expression': '13.0 + 20.4'})
+  tool: 33.4
+  ai: The population of Lahore is 13.0 million and the population of Karachi is 20.4 million. Adding these together 
+
+create_agent (the same loop, ready-made):
+  human: What is the population of Lahore plus the population of Karachi, in millions?
+  model calls city_population({'city': 'Lahore'})
+  model calls city_population({'city': 'Karachi'})
+  tool: 13.0
+  tool: 20.4
+  model calls calculator({'expression': '13.0 + 20.4'})
+  tool: 33.4
+  ai: The population of Lahore is 13.0 million and the population of Karachi is 20.4 million. Adding these together 
+
+Correct answer: 13.0 + 20.4 = 33.4

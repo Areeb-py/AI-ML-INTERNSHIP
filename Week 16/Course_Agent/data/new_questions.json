@@ -1,0 +1,14 @@
+[
+  {"question": "What is the weekly deliverable for Week 8?", "answerable": true, "keywords": [["lstm", "gru"], ["baseline"]]},
+  {"question": "Which week of the plan covers CNNs, and which visual explanation method does it list?", "answerable": true, "keywords": [["6"], ["grad-cam"]]},
+  {"question": "What is the Week 2 deliverable?", "answerable": true, "keywords": [["baseline"], ["evaluation", "write-up"]]},
+  {"question": "Which activities belong to Capstone Sprint 2?", "answerable": true, "keywords": [["error analysis", "ablation"], ["improve", "experiment"]]},
+  {"question": "Which three models are compared in the Week 03 bank churn project?", "answerable": true, "keywords": [["random forest"], ["xgboost"], ["lightgbm"]]},
+  {"question": "Under what file name is the trained bank churn pipeline saved?", "answerable": true, "keywords": [["best_churn_model"]]},
+  {"question": "Which values of k does the credit card project test for K-Means?", "answerable": true, "keywords": [["2"], ["8"]]},
+  {"question": "Which optimizer does the NumPy network in the telecom churn project use?", "answerable": true, "keywords": [["adam"]]},
+  {"question": "What test accuracy did the fine-tuned ResNet-18 reach on CIFAR-10?", "answerable": true, "keywords": [["84.1"]]},
+  {"question": "Which CIFAR-10 class had the lowest accuracy for the from-scratch CNN trained on all images?", "answerable": true, "keywords": [["cat"]]},
+  {"question": "What is the phone number of the internship supervisor?", "answerable": false},
+  {"question": "What is the office address of Axiom Intelligent Solutions?", "answerable": false}
+]

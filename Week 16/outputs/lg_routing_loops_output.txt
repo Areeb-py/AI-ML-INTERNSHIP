@@ -1,0 +1,8 @@
+Topic: a neural network
+  try 1: 32 words -> A neural network is a computational model consisting of interconnected layers of artificia
+  try 2: 10 words -> A neural network processes data using interconnected layers of neurons.
+  finished after 2 tries, within the limit: True
+Topic: gradient descent
+  try 1: 28 words -> Gradient descent is an iterative optimization algorithm that adjusts model parameters by m
+  try 2: 12 words -> Gradient descent minimizes loss by updating parameters toward the steepest descent directi
+  finished after 2 tries, within the limit: True
