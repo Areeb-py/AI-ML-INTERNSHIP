@@ -26,6 +26,8 @@ def main():
     print("Original dataset shape:", df.shape)
     df = df.drop(columns=["customerID"], errors="ignore")
     df["TotalCharges"] = pd.to_numeric(df["TotalCharges"], errors="coerce")
+    # The 11 blank values belong to customers with tenure 0: not billed yet, so the total is 0
+    df.loc[df["tenure"] == 0, "TotalCharges"] = 0.0
     df["Churn"] = df["Churn"].map({"No": 0, "Yes": 1})
     df = df.dropna(subset=["Churn"])
 
