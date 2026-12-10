@@ -1,0 +1,27 @@
+The movie was absolutely [MASK].
+   fantastic  0.110
+   fabulous   0.069
+   successful 0.050
+Paris is the capital of [MASK].
+   france     0.486
+   martinique 0.097
+   algeria    0.040
+I went to the [MASK] to buy some bread.
+   bakery     0.257
+   market     0.143
+   kitchen    0.099
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+DistilBERT parameters: 66,362,880
+last_hidden_state: (2, 8, 768) (sentences, tokens, 768)
+Forward pass for 2 sentences on CPU: 29 ms
+Sentence vectors: (2, 768)
+These vectors are what a classification head learns from during fine-tuning.

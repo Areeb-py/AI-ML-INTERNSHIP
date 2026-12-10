@@ -1,0 +1,34 @@
+{
+  "results": {
+    "DistilBERT (fine-tuned)": {
+      "accuracy": 0.875,
+      "precision": 0.8602150537634409,
+      "recall": 0.9009009009009009,
+      "f1_macro": 0.8747745433225957,
+      "parameters": 66955010,
+      "train_sentences": 8000,
+      "train_minutes": 50.8,
+      "test_seconds": 57.5
+    },
+    "BiLSTM (Week 10)": {
+      "accuracy": 0.8371559633027523,
+      "precision": 0.8199152542372882,
+      "recall": 0.8716216216216216,
+      "f1_macro": 0.836740290698901,
+      "parameters": 1567234,
+      "train_sentences": "~64,000",
+      "train_minutes": 8.5,
+      "test_seconds": 0.4
+    },
+    "TF-IDF + logistic regression (Week 10)": {
+      "accuracy": 0.8142201834862385,
+      "f1_macro": 0.813655550865344
+    }
+  },
+  "agreement": {
+    "only_distilbert_correct": 82,
+    "only_lstm_correct": 49,
+    "both_wrong": 60,
+    "both_correct": 681
+  }
+}

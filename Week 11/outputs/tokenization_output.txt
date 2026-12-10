@@ -1,0 +1,18 @@
+Word tokens:      ['the', 'unbelievably', 'charming', 'film', "wasn't", 'boring', 'at', 'all', '!']
+Character tokens: ['t', 'h', 'e', ' ', 'u', 'n', 'b', 'e', 'l', 'i', 'e', 'v', 'a', 'b', 'l', 'y', ' ', 'c', 'h', 'a'] ... 52 in total
+WordPiece tokens: ['the', 'un', '##bel', '##ie', '##va', '##bly', 'charming', 'film', 'wasn', "'", 't', 'boring', 'at', 'all', '!']
+  '##' means: this piece continues the previous word
+Vocabulary size: 30522
+Token ids:      [101, 1996, 4895, 8671, 2666, 3567, 6321, 11951, 2143, 2347, 1005, 1056, 11771, 2012, 2035, 999, 102]
+Attention mask: [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+Back to tokens: ['[CLS]', 'the', 'un', '##bel', '##ie', '##va', '##bly', 'charming', 'film', 'wasn', "'", 't', 'boring', 'at', 'all', '!', '[SEP]']
+  [CLS] starts every input, [SEP] ends it
+Batch input_ids shape: (2, 12)
+tensor([[  101,  2307,  3185,  1012,   102,     0,     0,     0,     0,     0,
+             0,     0],
+        [  101,  1037,  2146,  1010,  4030,  1998,  4821, 15640,  2466,  2055,
+          2498,   102]])
+Attention mask (0 = padding the model must ignore):
+tensor([[1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0],
+        [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]])
+Decoded back to text: a long, slow and ultimately disappointing story about nothing

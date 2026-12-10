@@ -1,0 +1,7 @@
+Input ids: (3, 12)
+After embedding + positions: (3, 12, 64)
+After encoder block 1: (3, 12, 64) (shape never changes)
+After encoder block 2: (3, 12, 64) (shape never changes)
+Logits: (3, 2)
+Parameters in one block - ours: 49,984  nn.TransformerEncoderLayer: 49,984
+For scale: DistilBERT uses 6 such blocks with d_model=768 and 12 heads (66 million parameters).

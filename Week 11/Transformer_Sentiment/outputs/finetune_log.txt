@@ -1,0 +1,48 @@
+Loading weights:   0%|          | 0/100 [00:00<?, ?it/s]Loading weights:  12%|#2        | 12/100 [00:00<00:00, 92.09it/s]Loading weights:  22%|##2       | 22/100 [00:00<00:00, 94.94it/s]Loading weights:  39%|###9      | 39/100 [00:00<00:00, 121.16it/s]Loading weights:  52%|#####2    | 52/100 [00:00<00:00, 111.43it/s]Loading weights: 100%|##########| 100/100 [00:00<00:00, 193.95it/s]
+[transformers] [1mDistilBertForSequenceClassification LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     | 
+------------------------+------------+-
+vocab_layer_norm.bias   | UNEXPECTED | 
+vocab_layer_norm.weight | UNEXPECTED | 
+vocab_transform.bias    | UNEXPECTED | 
+vocab_transform.weight  | UNEXPECTED | 
+vocab_projector.bias    | UNEXPECTED | 
+classifier.bias         | MISSING    | 
+pre_classifier.bias     | MISSING    | 
+classifier.weight       | MISSING    | 
+pre_classifier.weight   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+Training sentences: 8000 (of 67349)   Dev sentences: 1000
+Steps per epoch: 250   total: 500
+Dev accuracy before fine-tuning: 0.4240  (random head)
+
+  epoch 1 step   25/500  loss 0.6942  (5.4 min)
+  epoch 1 step   50/500  loss 0.6524  (12.7 min)
+  epoch 1 step   75/500  loss 0.4538  (18.5 min)
+  epoch 1 step  100/500  loss 0.3639  (22.3 min)
+  epoch 1 step  125/500  loss 0.3123  (24.4 min)
+  epoch 1 step  150/500  loss 0.3320  (26.6 min)
+  epoch 1 step  175/500  loss 0.3236  (28.6 min)
+  epoch 1 step  200/500  loss 0.3091  (30.6 min)
+  epoch 1 step  225/500  loss 0.2597  (32.4 min)
+  epoch 1 step  250/500  loss 0.2852  (34.6 min)
+Epoch 1 dev accuracy: 0.8970
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  3.17it/s]Writing model shards: 100%|##########| 1/1 [00:00<00:00,  3.16it/s]
+  epoch 2 step  275/500  loss 0.1879  (36.8 min)
+  epoch 2 step  300/500  loss 0.1802  (38.6 min)
+  epoch 2 step  325/500  loss 0.2201  (40.4 min)
+  epoch 2 step  350/500  loss 0.2301  (41.9 min)
+  epoch 2 step  375/500  loss 0.1710  (43.1 min)
+  epoch 2 step  400/500  loss 0.2148  (44.3 min)
+  epoch 2 step  425/500  loss 0.1991  (45.7 min)
+  epoch 2 step  450/500  loss 0.2061  (47.0 min)
+  epoch 2 step  475/500  loss 0.1683  (48.4 min)
+  epoch 2 step  500/500  loss 0.2043  (50.2 min)
+Epoch 2 dev accuracy: 0.8950
+
+Fine-tuning took 50.8 minutes. Best dev accuracy: 0.8970
+Saved model to: D:\INternship\AI-ML-INTERNSHIP\completed weeks\Week 09\Transformer_Sentiment\models\distilbert-sst2

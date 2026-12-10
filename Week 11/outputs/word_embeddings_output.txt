@@ -1,0 +1,26 @@
+[transformers] [1mDistilBertModel LOAD REPORT[0m from: distilbert/distilbert-base-uncased
+Key                     | Status     |  | 
+------------------------+------------+--+-
+vocab_transform.weight  | UNEXPECTED |  | 
+vocab_layer_norm.weight | UNEXPECTED |  | 
+vocab_layer_norm.bias   | UNEXPECTED |  | 
+vocab_transform.bias    | UNEXPECTED |  | 
+vocab_projector.bias    | UNEXPECTED |  | 
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+Embedding table: (30522, 768) -> one vector of 768 numbers per token
+Cosine similarity
+    good - great   0.519
+    good - bad     0.549
+    good - banana  0.322
+   movie - film    0.671
+   movie - car     0.359
+    king - queen   0.657
+   paris - london  0.610
+Closest to 'happy': ['unhappy', 'happier', 'happiness', 'thrilled', 'happily']
+Closest to 'terrible': ['horrible', 'dreadful', 'awful', 'hideous', 'horrific']
+Closest to 'actor': ['actress', 'actors', 'actresses', 'comedian', 'playwright']
+Contextual vectors for 'bank' (after the transformer):
+  river bank vs money bank: 0.708
+  money bank vs loan bank:  0.897
+  The two financial meanings are closer to each other than to the river meaning.
