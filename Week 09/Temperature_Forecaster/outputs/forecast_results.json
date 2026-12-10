@@ -1,0 +1,41 @@
+{
+  "test_period": "1990",
+  "results": {
+    "naive (yesterday)": {
+      "mae": 2.024931506849315,
+      "rmse": 2.5824009217292243
+    },
+    "seasonal naive (last year)": {
+      "mae": 2.8673972602739726,
+      "rmse": 3.650760851455563
+    },
+    "7-day moving average": {
+      "mae": 2.0371819960861055,
+      "rmse": 2.6331728210270557
+    },
+    "linear regression (30 lags)": {
+      "mae": 1.7407740739668538,
+      "rmse": 2.2626277786053284
+    },
+    "LSTM (30-day window)": {
+      "mae": 1.7232956089451361,
+      "rmse": 2.2331645246748866
+    },
+    "GRU (30-day window)": {
+      "mae": 1.7052483886896568,
+      "rmse": 2.2284914948507546
+    }
+  },
+  "neural_details": {
+    "LSTM (30-day window)": {
+      "best_epoch": 33,
+      "train_seconds": 28.5,
+      "parameters": 17217
+    },
+    "GRU (30-day window)": {
+      "best_epoch": 39,
+      "train_seconds": 77.1,
+      "parameters": 12929
+    }
+  }
+}
