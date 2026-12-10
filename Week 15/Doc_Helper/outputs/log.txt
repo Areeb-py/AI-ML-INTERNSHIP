@@ -1,0 +1,25 @@
+
+Week 02/README.md  (47.2 s)
+  summary (25 words): This week covered supervised ML, regression, and classification using Scikit-learn. We learned data splitting, metrics like F1-score, overfitting, and bias-variance trade-offs to build predictive models.
+  week 2 (correct: True), project: Supervised Machine Learning (in text: True)
+  libraries: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn (in text: 6/6)
+
+Week 03/README.md  (48.3 s)
+  summary (25 words): This week covered tree-based models, feature engineering, and pipelines. I built a bank churn project using Random Forest, XGBoost, and LightGBM to predict customer retention.
+  week 3 (correct: True), project: Bank Customer Churn Prediction (in text: True)
+  libraries: Python, Pandas, NumPy, Scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn (in text: 8/8)
+
+Week 04/README.md  (45.6 s)
+  summary (26 words): This week covered unsupervised learning, including K-Means, PCA, and anomaly detection. We built a credit card clustering project using Python to segment customers and identify anomalies.
+  week 4 (correct: True), project: Credit Card Customer Intelligence (in text: True)
+  libraries: Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn (in text: 6/6)
+
+Week 05/README.md  (58.9 s)
+  summary (30 words): This week covered deep learning basics: perceptrons, activation functions, backpropagation, and PyTorch. Built neural networks from scratch in NumPy before implementing them with PyTorch's `nn.Module`, Autograd, optimizers, and regularization techniques.
+  week 5 (correct: True), project: Week 05 – Neural Networks and PyTorch Fundamentals (in text: True)
+  libraries: Python, NumPy, PyTorch (in text: 3/3)
+
+Week 06/README.md  (80.9 s)
+  summary (31 words): This week covered CNNs, convolution, pooling, and architectures like LeNet, VGG, and ResNet. We built models from scratch and applied transfer learning on CIFAR-10, achieving 84% accuracy with a pretrained model.
+  week 6 (correct: True), project: CIFAR-10 Image Classification (in text: True)
+  libraries: NumPy, PyTorch, Torchvision, Scikit-learn, Matplotlib (in text: 5/5)

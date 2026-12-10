@@ -1,0 +1,11 @@
+Filled-in template:
+   system -> You explain things to a child in one sentence.
+   human -> Explain gravity.
+
+Chain: Gravity is like an invisible invisible magnet that pulls everything on Earth toward the ground, making it hard for us to jump high and easy for objects to fall.
+
+Parallel keys: ['child', 'original'] | input passed through: {'audience': 'pilot', 'topic': 'lift'}
+
+With a Python step: {'text': 'Overfitting is when your model memorizes the training data too closely, capturing its noise and specific quirks rather than learning the underlying general patterns needed to make accurate predictions on new, unseen data.', 'words': 33}
+
+Steps in the chain: ['ChatPromptTemplate', 'ChatOllama', 'StrOutputParser']

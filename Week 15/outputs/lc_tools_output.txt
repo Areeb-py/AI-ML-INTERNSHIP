@@ -1,0 +1,14 @@
+What the model sees: calculator | Calculate an arithmetic expression such as '12 * (3 + 4)'. | {'expression': {'title': 'Expression', 'type': 'string'}}
+
+Question: What is 1234 * 5678?
+  model asked for calculator({'expression': '1234 * 5678'}) -> 7006652
+  final answer: The result of $1234 \times 5678$ is **7,006,652**.
+
+Question: What is the population of Lahore?
+  model asked for city_population({'city': 'Lahore'}) -> 13.0
+  final answer: The population of Lahore is 13.0 million.
+
+Question: Say hello.
+  no tool needed -> Hello! How can I help you today?
+
+Unsafe expression refused: only numbers and + - * / are allowed

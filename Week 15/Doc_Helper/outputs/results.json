@@ -1,0 +1,100 @@
+[
+  {
+    "file": "Week 02/README.md",
+    "summary": "This week covered supervised ML, regression, and classification using Scikit-learn. We learned data splitting, metrics like F1-score, overfitting, and bias-variance trade-offs to build predictive models.",
+    "summary_words": 25,
+    "week": 2,
+    "project": "Supervised Machine Learning",
+    "libraries": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "week_correct": true,
+    "project_in_text": true,
+    "libraries_in_text": "6/6",
+    "invented_libraries": [],
+    "seconds": 46.1
+  },
+  {
+    "file": "Week 03/README.md",
+    "summary": "This week covered tree-based models, feature engineering, and pipelines. I built a bank churn project using Random Forest, XGBoost, and LightGBM to predict customer retention.",
+    "summary_words": 25,
+    "week": 3,
+    "project": "Bank Customer Churn Prediction",
+    "libraries": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "XGBoost",
+      "LightGBM",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "week_correct": true,
+    "project_in_text": true,
+    "libraries_in_text": "8/8",
+    "invented_libraries": [],
+    "seconds": 62.0
+  },
+  {
+    "file": "Week 04/README.md",
+    "summary": "This week covered unsupervised learning, including K-Means, PCA, and anomaly detection. We built a credit card clustering project using Python to segment customers and identify anomalies.",
+    "summary_words": 26,
+    "week": 4,
+    "project": "Credit Card Customer Intelligence",
+    "libraries": [
+      "Python",
+      "Pandas",
+      "NumPy",
+      "Scikit-learn",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    "week_correct": true,
+    "project_in_text": true,
+    "libraries_in_text": "6/6",
+    "invented_libraries": [],
+    "seconds": 59.7
+  },
+  {
+    "file": "Week 05/README.md",
+    "summary": "This week covered deep learning basics: perceptrons, activation functions, backpropagation, and PyTorch. Built neural networks from scratch in NumPy before implementing them with PyTorch's `nn.Module`, Autograd, optimizers, and regularization techniques.",
+    "summary_words": 30,
+    "week": 5,
+    "project": "Week 05 – Neural Networks and PyTorch Fundamentals",
+    "libraries": [
+      "Python",
+      "NumPy",
+      "PyTorch"
+    ],
+    "week_correct": true,
+    "project_in_text": true,
+    "libraries_in_text": "3/3",
+    "invented_libraries": [],
+    "seconds": 83.7
+  },
+  {
+    "file": "Week 06/README.md",
+    "summary": "This week covered CNNs, convolution, pooling, and architectures like LeNet, VGG, and ResNet. We built models from scratch and applied transfer learning on CIFAR-10, achieving 84% accuracy with a pretrained model.",
+    "summary_words": 31,
+    "week": 6,
+    "project": "CIFAR-10 Image Classification",
+    "libraries": [
+      "NumPy",
+      "PyTorch",
+      "Torchvision",
+      "Scikit-learn",
+      "Matplotlib"
+    ],
+    "week_correct": true,
+    "project_in_text": true,
+    "libraries_in_text": "5/5",
+    "invented_libraries": [],
+    "seconds": 140.4
+  }
+]

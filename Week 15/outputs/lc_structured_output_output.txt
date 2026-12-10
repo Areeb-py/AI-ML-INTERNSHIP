@@ -1,0 +1,4 @@
+Ticket -> {'product': 'X200 headphones', 'problem': 'Stopped charging after a week', 'urgency': 'high', 'wants_refund': True}
+Ticket -> {'product': 'blender lid', 'problem': 'loose', 'urgency': 'low', 'wants_refund': False}
+
+Rejected: Input should be 'low', 'medium' or 'high'

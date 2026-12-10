@@ -1,0 +1,11 @@
+0.369  week 12: Word Error Rate counts wrong, missing and extra words in a transcript.
+0.104  week 8: IoU is the overlap of two boxes divided by their combined area.
+
+Q: How is speech recognition quality measured?
+A: Week 12 explains that speech recognition quality is measured using Word Error Rate, which counts wrong, missing, and extra words in a transcript.
+
+Q: What is a skip connection?
+A: Week 6 describes a skip connection as a block's input added to its output, while Week 5 discusses dropout as a method to reduce overfitting by randomly switching off neurons.
+
+Q: Who won the 2018 World Cup?
+A: I don't know.
