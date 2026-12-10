@@ -1,0 +1,16 @@
+
+[en] demo_en_question.wav
+  1. heard:       Hello what time is it right now?
+  2. intent:      time
+  3. reply:       It is 2:33 PM.
+  4. spoken to:   reply_en_demo_en_question.wav
+  timings (s):    {'speech_to_text': 4.87, 'text_processing': 0.0, 'text_to_speech': 0.9}
+
+[ur] demo_ur_question.wav
+  1. heard:       کیا آپ مجیو وقت بتر سکتے ہیں؟
+  2. intent:      time
+  3. reply:       اس وقت ۱۴:۳۳ بجے ہیں۔
+  4. spoken to:   reply_ur_demo_ur_question.wav
+  timings (s):    {'speech_to_text': 5.99, 'text_processing': 0.0, 'text_to_speech': 1.44}
+
+Saved: D:\INternship\AI-ML-INTERNSHIP\completed weeks\Week 10\Voice_Pipeline\outputs\demo_results.json

@@ -1,0 +1,7 @@
+Transcript: MISTER QUILTER IS THE APOSTLE OF THE MIDDLE CLASSES AND WE ARE GLAD TO WELCOME HIS GOSPEL
+Duration: 5.86 s  (93680 samples at 16000 Hz)
+Spectrogram: (201, 586) (frequency bins, time frames)
+Mel spectrogram: (80, 586) (80 mel bands, time frames)
+MFCCs: (13, 586) (13 coefficients, time frames)
+Frames per second: 100
+Saved speech_features.png

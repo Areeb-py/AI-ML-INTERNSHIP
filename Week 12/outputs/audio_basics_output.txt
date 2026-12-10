@@ -1,0 +1,11 @@
+Samples: 32000 = 16000 per second x 2.0 seconds
+First 5 samples: [0.     0.086  0.1694 0.2477 0.3187]
+Value range: -0.5 to 0.5 (amplitude = loudness)
+
+Saved tone_440hz.wav, chord.wav and chirp.wav - open them to listen
+Read back: (32000,) samples at 16000 Hz
+
+Nyquist limit at 8000 Hz sampling: 4000 Hz
+A real 7000 Hz tone sampled at 8000 Hz looks like: 1000 Hz  (aliasing)
+
+Common sample rates: 8 kHz (telephone), 16 kHz (speech AI), 44.1 kHz (music CDs)

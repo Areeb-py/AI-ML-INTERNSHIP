@@ -1,0 +1,26 @@
+{
+  "English - Whisper-small": {
+    "utterances": 73,
+    "wer": 0.06159110350727117,
+    "cer": 0.025566811384466957,
+    "wer_simple_normalisation": 0.07391304347826087,
+    "audio_minutes": 8.02,
+    "real_time_factor": 0.785
+  },
+  "English - wav2vec2-base-960h": {
+    "utterances": 73,
+    "wer": 0.05474764756201882,
+    "cer": 0.017366136034732273,
+    "wer_simple_normalisation": 0.05304347826086957,
+    "audio_minutes": 8.02,
+    "real_time_factor": 0.145
+  },
+  "Urdu - Whisper-small (TTS round trip)": {
+    "utterances": 10,
+    "wer": 0.3620689655172414,
+    "cer": 0.140625,
+    "wer_simple_normalisation": 0.3620689655172414,
+    "audio_minutes": 0.41,
+    "real_time_factor": 1.663
+  }
+}

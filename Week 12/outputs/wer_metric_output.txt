@@ -1,0 +1,8 @@
+reference                   hypothesis                     errors    WER  jiwer
+the cat sat on the mat      the cat sat on the mat              0   0.00   0.00
+the cat sat on the mat      the cat sat on a mat                1   0.17   0.17
+the cat sat on the mat      the cat sat on mat                  1   0.17   0.17
+the cat sat on the mat      the big cat sat on the mat          1   0.17   0.17
+turn on the kitchen lights  turn of the chicken light           3   0.60   0.60
+Hello, World!               hello world                         0   0.00   0.00
+CER example: 'kitchen' vs 'chicken' -> 0.571

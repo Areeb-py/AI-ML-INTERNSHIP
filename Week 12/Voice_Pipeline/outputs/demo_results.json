@@ -1,0 +1,32 @@
+[
+  {
+    "input": "D:\\INternship\\AI-ML-INTERNSHIP\\completed weeks\\Week 10\\Voice_Pipeline\\outputs\\demo_en_question.wav",
+    "input_seconds": 2.54,
+    "transcript": "Hello what time is it right now?",
+    "clean_text": "hello what time is it right now?",
+    "intent": "time",
+    "reply": "It is 2:33 PM.",
+    "reply_audio": "D:\\INternship\\AI-ML-INTERNSHIP\\completed weeks\\Week 10\\Voice_Pipeline\\outputs\\reply_en_demo_en_question.wav",
+    "reply_seconds": 1.01,
+    "timings_seconds": {
+      "speech_to_text": 4.87,
+      "text_processing": 0.0,
+      "text_to_speech": 0.9
+    }
+  },
+  {
+    "input": "D:\\INternship\\AI-ML-INTERNSHIP\\completed weeks\\Week 10\\Voice_Pipeline\\outputs\\demo_ur_question.wav",
+    "input_seconds": 2.56,
+    "transcript": "کیا آپ مجیو وقت بتر سکتے ہیں؟",
+    "clean_text": "کیا آپ مجیو وقت بتر سکتے ہیں؟",
+    "intent": "time",
+    "reply": "اس وقت ۱۴:۳۳ بجے ہیں۔",
+    "reply_audio": "D:\\INternship\\AI-ML-INTERNSHIP\\completed weeks\\Week 10\\Voice_Pipeline\\outputs\\reply_ur_demo_ur_question.wav",
+    "reply_seconds": 1.71,
+    "timings_seconds": {
+      "speech_to_text": 5.99,
+      "text_processing": 0.0,
+      "text_to_speech": 1.44
+    }
+  }
+]

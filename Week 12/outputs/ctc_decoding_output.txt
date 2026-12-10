@@ -1,0 +1,9 @@
+frames hh_e_ll_ll_oo   -> 'hello'
+frames hheell_lloo     -> 'hello'
+frames _h_e_l_l_o_     -> 'hello'
+frames hhelllo         -> 'helo'
+Note 'hhelllo' -> 'helo': without a blank between them, repeated l's merge.
+Most likely symbol per frame: hh_ee_l_ll_o
+Decoded text: hello
+CTC loss for the correct text 'hello': 0.540
+CTC loss for a wrong text 'hole':     2.484  (higher = less likely)

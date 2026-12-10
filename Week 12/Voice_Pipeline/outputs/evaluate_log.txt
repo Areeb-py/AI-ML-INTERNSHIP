@@ -1,0 +1,28 @@
+English: LibriSpeech (real human speech)
+
+[transformers] Both `max_new_tokens` (=200) and `max_length`(=448) seem to have been set. `max_new_tokens` will take precedence. Please refer to the documentation for more information. (https://huggingface.co/docs/transformers/main/en/main_classes/text_generation)
+  Whisper-small: 20/73
+  Whisper-small: 40/73
+  Whisper-small: 60/73
+Whisper-small            WER 0.062   CER 0.026   (simple normalisation WER 0.074)   RTF 0.785
+  wav2vec2-base-960h: 20/73
+  wav2vec2-base-960h: 40/73
+  wav2vec2-base-960h: 60/73
+wav2vec2-base-960h       WER 0.055   CER 0.017   (simple normalisation WER 0.053)   RTF 0.145
+
+Urdu: TTS round trip (synthetic speech)
+Whisper-small (ur)       WER 0.362   CER 0.141   (simple normalisation WER 0.362)   RTF 1.663
+
+Worst English sentences for Whisper:
+  WER 1.00
+    ref: NOT EXACTLY RETURNED KALIKO
+    hyp: Not exactly, we've turned calico.
+  WER 0.50
+    ref: KALIKO HESITATED
+    hyp: Calico hesitated.
+  WER 0.42
+    ref: IROLG LOOKED AMAZED AT THE SUDDEN FURY OF THE ATTACK THEN SMILED
+    hyp: I rolled, clicked the maze at the sudden fury of the attack, then smiled.
+
+Saved: D:\INternship\AI-ML-INTERNSHIP\completed weeks\Week 10\Voice_Pipeline\outputs\wer_results.json
+Saved: D:\INternship\AI-ML-INTERNSHIP\completed weeks\Week 10\Voice_Pipeline\outputs\transcripts.csv

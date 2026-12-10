@@ -1,0 +1,9 @@
+[en] facebook/mms-tts-eng  (36M parameters)
+     text tokens: 155   audio: 5.2 s at 16000 Hz
+     generated in 4.54 s  -> real-time factor 0.87
+     saved tts_en.wav
+[ur] facebook/mms-tts-urd-script_arabic  (36M parameters)
+     text tokens: 145   audio: 6.6 s at 16000 Hz
+     generated in 4.28 s  -> real-time factor 0.65
+     saved tts_ur.wav
+Real-time factor < 1 means it speaks faster than real time.
