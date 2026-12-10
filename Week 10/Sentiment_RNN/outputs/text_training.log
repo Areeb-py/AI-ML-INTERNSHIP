@@ -1,0 +1,23 @@
+Train: 63982  Dev: 3367  Test: 872
+Positive share in train: 55.7%
+Vocabulary size: 13312
+
+Training bidirectional LSTM...
+  LSTM epoch 1  train loss 0.4959  dev accuracy 0.8699
+  LSTM epoch 2  train loss 0.2906  dev accuracy 0.9038
+  LSTM epoch 3  train loss 0.2162  dev accuracy 0.9219
+  LSTM epoch 4  train loss 0.1776  dev accuracy 0.9284
+
+Training bidirectional GRU...
+  GRU epoch 1  train loss 0.5024  dev accuracy 0.8646
+  GRU epoch 2  train loss 0.2997  dev accuracy 0.9088
+  GRU epoch 3  train loss 0.2265  dev accuracy 0.9234
+  GRU epoch 4  train loss 0.1863  dev accuracy 0.9305
+
+Model                             Accuracy  F1 (macro)
+majority class                      0.5092      0.3374
+TF-IDF + logistic regression        0.8142      0.8137
+BiLSTM                              0.8372      0.8367
+BiGRU                               0.8578      0.8578
+
+Saved: D:\INternship\AI-ML-INTERNSHIP\completed weeks\Week 08\Sequence_Models_Benchmark\outputs\text_results.json
